@@ -1,5 +1,5 @@
 import { Award } from "lucide-react";
-import { educations } from "@/src/data/education";
+import { certifications, educations } from "@/src/data/education";
 import SectionHeading from "../shared/SectionHeading";
 import Reveal from "../shared/Reveal";
 
@@ -41,23 +41,28 @@ const Education = () => {
                     </li>
                   ))}
                 </ul>
-
-                {edu.certifications.length > 0 ? (
-                  <ul className="mt-8 flex flex-wrap gap-3">
-                    {edu.certifications.map((cert) => (
-                      <li
-                        key={cert}
-                        className="label-mono inline-flex items-center gap-2 border border-border px-3 py-2 text-foreground">
-                        <Award className="h-3.5 w-3.5 text-primary" />
-                        {cert}
-                      </li>
-                    ))}
-                  </ul>
-                ) : null}
               </div>
             </article>
           </Reveal>
         ))}
+
+        <Reveal delay={educations.length * 60}>
+          <div className="grid grid-cols-1 gap-4 border-t border-border py-8 md:grid-cols-12 md:gap-12">
+            <h3 className="text-base font-semibold tracking-tight text-foreground md:col-span-3">
+              Certifications
+            </h3>
+            <ul className="flex flex-wrap gap-3 md:col-span-9">
+              {certifications.map((cert) => (
+                <li
+                  key={cert.id}
+                  className="label-mono inline-flex items-center gap-2 border border-border px-3 py-2 text-foreground">
+                  <Award className="h-3.5 w-3.5 text-primary" />
+                  {cert.name}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

@@ -1,3 +1,5 @@
+import { profile } from "@/src/data/profile";
+
 const StatusBadge = () => {
   return (
     <span className="inline-flex items-center gap-2.5">
@@ -6,7 +8,7 @@ const StatusBadge = () => {
         <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-500" />
       </span>
       <span className="label-mono normal-case tracking-[0.12em] text-emerald-600 dark:text-emerald-400">
-        Available for Work &amp; Freelance
+        {profile.status}
       </span>
     </span>
   );

@@ -6,7 +6,7 @@ export interface SkillGroup {
 export const stack: SkillGroup[] = [
   {
     category: "Languages",
-    skills: ["Go (Golang)", "TypeScript", "JavaScript", "Python", "SQL", "HTML5", "CSS3"],
+    skills: ["Go (Golang)", "TypeScript", "JavaScript", "SQL", "Python"],
   },
   {
     category: "Frontend",
@@ -17,6 +17,8 @@ export const stack: SkillGroup[] = [
       "TanStack Query",
       "Zustand",
       "Redux",
+      "HTML5",
+      "CSS3",
     ],
   },
   {
@@ -24,14 +26,31 @@ export const stack: SkillGroup[] = [
     skills: [
       "Gin",
       "GoFiber",
+      "net/http",
       "Node.js",
       "Express.js",
-      "Socket.io",
+      "gRPC",
+      "REST API",
+      "WebSocket",
+      "WebRTC",
+      "RabbitMQ",
+      "sqlc",
       "Prisma",
       "PostgreSQL",
+      "MySQL",
       "MongoDB",
       "Redis",
-      "Kafka",
+    ],
+  },
+  {
+    category: "AI & LLM",
+    skills: [
+      "RAG",
+      "Vector Embeddings",
+      "k-NN Search",
+      "OpenAI API",
+      "Gemini API",
+      "Gemini Live",
     ],
   },
   {
@@ -57,6 +76,7 @@ export const stack: SkillGroup[] = [
       "Agile / Scrum",
       "Code Review",
       "Clean Code",
+      "Domain-Driven Design",
     ],
   },
 ];

@@ -7,7 +7,12 @@ export interface Education {
   periodStart: string;
   periodEnd: string;
   highlights: string[];
-  certifications: string[];
+}
+
+export interface Certification {
+  id: string;
+  name: string;
+  issuer: string;
 }
 
 export const educations: Education[] = [
@@ -15,21 +20,20 @@ export const educations: Education[] = [
     id: "dumbways-bootcamp",
     institution: "Dumbways Indonesia",
     degree: "Full Stack Web Development Bootcamp",
-    location: "Depok, Indonesia",
+    location: "Indonesia",
     period: "Sep 2025 — Nov 2025",
     periodStart: "2025-09",
     periodEnd: "2025-11",
     highlights: [
-      "Architected production-ready, high-concurrency web applications using Go (Golang), Next.js, and Node.js.",
+      "Built production-style web applications with Go (Golang), Next.js, and Node.js.",
       "Designed and optimized relational and caching data structures with PostgreSQL, MySQL, and Redis.",
       "Applied Agile/Scrum methodologies and clean code practices, executing rigorous code reviews via Git/GitHub.",
     ],
-    certifications: [],
   },
   {
     id: "smk-negeri-3-kota-bekasi",
     institution: "SMK Negeri 3 Kota Bekasi",
-    degree: "Computer and Network Engineer",
+    degree: "Computer and Network Engineering",
     location: "Bekasi, Indonesia",
     period: "Jul 2017 — Mar 2020",
     periodStart: "2017-07",
@@ -37,6 +41,13 @@ export const educations: Education[] = [
     highlights: [
       "Built a solid technical foundation in server administration and network infrastructure.",
     ],
-    certifications: ["MTCNA — MikroTik Certified Network Associate"],
+  },
+];
+
+export const certifications: Certification[] = [
+  {
+    id: "mtcna",
+    name: "MTCNA — MikroTik Certified Network Associate",
+    issuer: "MikroTik",
   },
 ];

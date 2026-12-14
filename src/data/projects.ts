@@ -39,19 +39,22 @@ export const projects: Project[] = [
     category: "AI-Powered Learning Platform",
     images: [educId1, educId2, educId3],
     description:
-      "An AI learning platform that turns raw learning material into an interactive study experience, with retrieval-augmented generation over YouTube and PDF sources plus real-time live voice interaction.",
+      "An AI learning platform (PWA) that turns a topic or any source — YouTube, PDF, or URL — into lessons, quizzes, flashcards, slides, podcasts, and learning videos, with a live voice tutor and a browser-sandboxed coding lab.",
     highlights: [
-      "Architected a RAG orchestration pipeline that ingests and reasons over YouTube and PDF content.",
-      "Built real-time live voice interaction directly into the learning flow.",
-      "Delivered a Golang backend and Next.js frontend with integrated payment gateway and automated email notifications.",
+      "Designed a RAG pipeline that generates lessons from YouTube, PDF, and web sources.",
+      "Built a real-time voice tutor on Gemini Live, plus a browser-sandboxed coding lab.",
+      "Queued long-running video rendering asynchronously over RabbitMQ and integrated the SumoPod payment gateway.",
+      "Shipped to production as founder and sole developer, with ~80 registered users.",
     ],
     tech: [
-      "Golang",
+      "Go (Golang)",
       "Next.js",
-      "RAG",
+      "RabbitMQ",
+      "Gemini Live",
       "OpenAI / Gemini API",
-      "Payment Gateway",
-      "Email SMTP",
+      "RAG",
+      "PWA",
+      "SumoPod",
     ],
     links: [{ label: "Live Site", href: "https://www.educasi.id" }],
   },
@@ -62,10 +65,10 @@ export const projects: Project[] = [
     category: "E-Commerce Platform",
     images: [ecommerce1, ecommerce2, ecommerce3, ecommerce4],
     description:
-      "Architected a full-scale food e-commerce platform, delivering a streamlined checkout experience.",
+      "A full-stack food e-commerce platform covering product browsing and checkout, with a Next.js storefront on top of an Express.js and MongoDB API.",
     highlights: [
-      "Integrated the Midtrans Payment Gateway and secure webhooks to automate real-time order status updates and ensure seamless transaction handling.",
-      "Delivered a streamlined checkout experience backed by a containerised deployment and CI/CD pipeline.",
+      "Integrated the Midtrans payment gateway and secure webhooks to update order status in real time.",
+      "Built the storefront in Next.js with Zustand state management, backed by an Express.js and MongoDB API.",
     ],
     tech: ["Next.js", "Express.js", "MongoDB", "Zustand", "Midtrans"],
     links: [
@@ -87,7 +90,7 @@ export const projects: Project[] = [
     category: "Circle App",
     images: [circle1, circle2, circle3, circle4],
     description:
-      "A high-performance social networking platform built around real-time interaction, where messaging and feed updates land with effectively zero latency.",
+      "A social networking platform built around real-time interaction, where messaging and feed updates land with effectively zero latency.",
     highlights: [
       "Built a real-time social networking platform with live messaging and feed interactions.",
       "Optimized system performance with Redis caching and Socket.io for zero-latency communication.",

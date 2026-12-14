@@ -9,10 +9,10 @@ export interface Profile {
 
 export const profile: Profile = {
   name: "Hanif Sholihin",
-  title: "Full Stack Developer",
-  status: "Available for Remote Work & Freelance",
+  title: "Full Stack Engineer",
+  status: "Full Stack Engineer @ Solaria",
   summary:
-    "Full Stack Developer with hands-on experience building end-to-end web applications, specializing in Go, Next.js, and AI automation. Committed to delivering scalable, production-ready infrastructure and clean code in Agile environments.",
-  cvPath: "/Cv_Ats_Hanif_Sholihin.pdf",
+    "Full Stack Engineer who ships production systems end to end, from requirements and UAT to monitoring. Builds Go microservices and Next.js frontends across a nationwide multi-outlet platform, cut a government tax system's API response time from ~5–6 s to ~200 ms, and runs AI in production: RAG, vector search, and live voice.",
+  cvPath: "/Hanif-Sholihin-CV.pdf",
   cvFileName: "Hanif-Sholihin-CV.pdf",
 };
